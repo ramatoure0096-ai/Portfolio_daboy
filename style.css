@@ -79,6 +79,9 @@ svg { width: 1.1em; height: 1.1em; flex-shrink: 0; vertical-align: -0.15em; }
 .entete__ligne { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .logo { font-family: "Outfit", sans-serif; font-weight: 800; font-size: 1.5rem; }
 .logo span { color: var(--accent); }
+.logo { display: inline-flex; align-items: center; gap: .55rem; }
+.logo__boule { width: 1.5rem; height: 1.5rem; border-radius: 50%; flex-shrink: 0; background: radial-gradient(circle at 35% 30%, #FFC2DF 0%, var(--accent) 45%, #C2266A 100%); box-shadow: 0 0 14px rgba(255, 79, 160, .55); transition: transform .3s ease; }
+.logo:hover .logo__boule { transform: scale(1.12); }
 .menu { display: flex; align-items: center; gap: 1.8rem; font-weight: 500; }
 .menu a:not(.bouton):hover, .menu a.actif { color: var(--accent); }
 .entete { transition: box-shadow .3s; }

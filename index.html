@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramata TOURE — Développeuse mobile & web</title>
+  <meta name="claude:search" content="Portfolio personnel d'une développeuse mobile et web, en noir et rose. On y parcourt ses projets, une application Android Flutter et une plateforme web de scolarité, avec captures d'écran, fonctionnalités, architecture, compétences, parcours et contact. Site vitrine d'une seule page, style CV en ligne.">
+  <meta name="description" content="Portfolio de Ramata TOURE, développeuse mobile Flutter et web PHP, DTS Génie Informatique (INPTIC, Libreville).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a href="#accueil" class="logo">Ramata<span>.</span></a>
+      <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact" class="bouton bouton--petit">Me contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== ACCUEIL ========== -->
+    <section id="accueil" class="hero">
+      <div class="conteneur hero__grille">
+        <div class="hero__texte">
+          <p class="etiquette">Disponible pour un emploi ou un stage</p>
+          <h1>Bonjour, je suis <span class="accent">Ramata TOURE</span>.</h1>
+          <p class="hero__machine">Je crée <span id="mot" data-mots='["des applications mobiles.", "des sites web.", "des tableaux de bord.", "des interfaces claires."]'>des applications mobiles.</span><span class="curseur" aria-hidden="true"></span></p>
+          <p class="hero__sous-titre">
+            Développeuse <strong>mobile</strong> (Flutter) et <strong>web</strong> (PHP, Laravel).
+            Je conçois des applications claires et sécurisées qui simplifient le travail au quotidien,
+            de la modélisation de la base de données jusqu'à la livraison.
+          </p>
+          <p class="hero__lieu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> DTS Génie Informatique · INPTIC · Libreville, Gabon</p>
+          <div class="hero__boutons">
+            <a href="#projets" class="bouton">Voir mes projets</a>
+            <a href="#contact" class="bouton bouton--contour">Me contacter</a>
+          </div>
+        </div>
+        <div class="hero__visuel">
+          <img class="portrait" src="img/ramata-toure.jpg" alt="Photo de Ramata TOURE">
+          <div class="telephone telephone--incline">
+            <img src="img/cnx-tableau-de-bord.jpg" alt="Tableau de bord de l'application CNX LINK Mobile">
+          </div>
+        </div>
+      </div>
+
+      <div class="conteneur chiffres">
+        <div class="chiffre"><strong data-cible="3">3</strong><span>projets mobile et web</span></div>
+        <div class="chiffre"><strong data-cible="243">243</strong><span>fichiers Dart écrits</span></div>
+        <div class="chiffre"><strong data-cible="115" data-suffixe="/115">115/115</strong><span>tests automatisés réussis</span></div>
+        <div class="chiffre"><strong>v1.0.0</strong><span>APK livré en entreprise</span></div>
+      </div>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section id="apropos" class="section">
+      <div class="conteneur apropos">
+        <div>
+          <p class="etiquette">À propos</p>
+          <h2>Du besoin réel à l'application livrée</h2>
+          <p class="texte">
+            Je suis diplômée en Génie Informatique de l'INPTIC. Pendant mon stage chez CNX 4.0, j'ai conçu et livré
+            seule l'application mobile de la plateforme CNX LINK, utilisée par les clients, fournisseurs et partenaires du cabinet.
+          </p>
+          <p class="texte">
+            En parallèle, je développe une plateforme web de gestion de la scolarité pour l'INPTIC, en commençant par
+            le suivi des absences, et j'ai créé Gabon Signalement, une carte citoyenne pour signaler les problèmes de routes et de réseaux. J'aime partir d'un problème concret, le modéliser proprement (UML, Merise),
+            puis écrire un code organisé, testé et facile à maintenir.
+          </p>
+        </div>
+        <div class="atouts">
+          <div class="atout">
+            <span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span>
+            <div><h3>Mobile d'abord</h3><p>Des écrans pensés pour le téléphone, utilisables en déplacement.</p></div>
+          </div>
+          <div class="atout">
+            <span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span>
+            <div><h3>Sécurité</h3><p>Double authentification, jetons renouvelés, droits par rôle.</p></div>
+          </div>
+          <div class="atout">
+            <span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span>
+            <div><h3>Qualité</h3><p>Tests automatisés et architecture modulaire, faciles à faire évoluer.</p></div>
+          </div>
+          <div class="atout">
+            <span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg></span>
+            <div><h3>Conception</h3><p>Cas d'utilisation, séquences, MCD et MLD avant d'écrire la première ligne.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+    <section id="projets" class="section section--fond">
+      <div class="conteneur">
+        <p class="etiquette">Projets</p>
+        <h2>Ce que j'ai réalisé</h2>
+
+        <div class="onglets" role="tablist" aria-label="Choisir un projet">
+          <button class="onglet" role="tab" id="onglet-cnx" aria-controls="projet-cnx" aria-selected="true">
+            <span class="onglet__ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span>
+            <span><strong>CNX LINK Mobile</strong><small>Flutter · Android</small></span>
+          </button>
+          <button class="onglet" role="tab" id="onglet-inptic" aria-controls="projet-inptic" aria-selected="false">
+            <span class="onglet__ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></span>
+            <span><strong>Plateforme INPTIC</strong><small>PHP · MySQL</small></span>
+          </button>
+          <button class="onglet" role="tab" id="onglet-signalement" aria-controls="projet-signalement" aria-selected="false">
+            <span class="onglet__ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+            <span><strong>Gabon Signalement</strong><small>React · Node.js</small></span>
+          </button>
+        </div>
+
+        <!-- ===================== PROJET 1 : CNX LINK MOBILE ===================== -->
+        <article class="projet panneau" id="projet-cnx" role="tabpanel" aria-labelledby="onglet-cnx" tabindex="0">
+          <div class="projet__entete">
+            <div>
+              <p class="projet__contexte">Stage · CNX 4.0 · 2026 · Application Android</p>
+              <h3>CNX LINK Mobile</h3>
+            </div>
+            <a href="https://github.com/ramata-ui/CNX-LINK_Mobile" class="bouton bouton--contour bouton--petit" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Voir le code</a>
+          </div>
+          <p class="projet__description">
+            Application Android qui prolonge le portail web CNX LINK sur smartphone. Les clients, fournisseurs
+            et partenaires de CNX 4.0 suivent leurs affaires, leurs rendez-vous et leurs demandes depuis leur téléphone,
+            avec la même API et la même base de données que le site web, sans rien dupliquer.
+          </p>
+
+          <div class="trio">
+            <div class="trio__bloc">
+              <h4>Le problème</h4>
+              <p>Pas d'application installable, un site pensé pour ordinateur, aucune notification et des reconnexions fréquentes sur le navigateur du téléphone.</p>
+            </div>
+            <div class="trio__bloc">
+              <h4>La solution</h4>
+              <p>Une application Flutter native qui reprend tous les services du portail, avec notifications push, visio intégrée et session qui reste ouverte en sécurité.</p>
+            </div>
+            <div class="trio__bloc">
+              <h4>Mon rôle</h4>
+              <p>Seule développeuse mobile : analyse, modélisation UML et Merise, développement, tests et livraison de l'APK signé.</p>
+            </div>
+          </div>
+
+          <!-- Galerie : pour ajouter une capture, copiez un bloc <figure> et changez l'image -->
+          <div class="galerie">
+            <figure><div class="telephone"><img src="img/cnx-connexion.jpg" alt="Écran de connexion" loading="lazy"></div><figcaption>Connexion</figcaption></figure>
+            <figure><div class="telephone"><img src="img/cnx-2fa.jpg" alt="Double authentification" loading="lazy"></div><figcaption>Double authentification</figcaption></figure>
+            <figure><div class="telephone"><img src="img/cnx-tableau-de-bord.jpg" alt="Tableau de bord" loading="lazy"></div><figcaption>Tableau de bord</figcaption></figure>
+            <figure><div class="telephone"><img src="img/cnx-rendez-vous.jpg" alt="Mes rendez-vous" loading="lazy"></div><figcaption>Rendez-vous</figcaption></figure>
+            <figure><div class="telephone"><img src="img/cnx-visio.jpg" alt="Visioconférence LiveKit" loading="lazy"></div><figcaption>Visio LiveKit</figcaption></figure>
+            <figure><div class="telephone"><img src="img/cnx-notifications.jpg" alt="Notifications" loading="lazy"></div><figcaption>Notifications push</figcaption></figure>
+          </div>
+
+          <h4 class="sous-titre">Fonctionnalités</h4>
+          <div class="grille-fonctions">
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span><h5>Connexion sécurisée</h5><p>Double authentification par code à 6 chiffres et codes de récupération.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></span><h5>Tableau de bord</h5><p>Activité de la semaine, requêtes, documents, annonces et projets en cours.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg></span><h5>Pipeline d'affaires</h5><p>Suivi des opportunités, offres et projets, phases et validation des offres.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg></span><h5>Requêtes et support</h5><p>Création de requêtes avec priorité et pièce jointe, suivi et messagerie.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></span><h5>Rendez-vous</h5><p>Calendrier, invitations, historique et liaison avec Google Agenda.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg></span><h5>Visioconférence</h5><p>Salle visio LiveKit intégrée : caméra, micro, partage d'écran, réactions.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg></span><h5>Notifications push</h5><p>Firebase Cloud Messaging, filtres « Non lues » et badge « Nouveau ».</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg></span><h5>Documents</h5><p>Espace documentaire, annonces et ressources de la marque CNX.</p></div>
+          </div>
+
+          <div class="deux-colonnes">
+            <div>
+              <h4 class="sous-titre">Architecture</h4>
+              <div class="flux">
+                <div class="flux__boite flux__boite--accent"><strong>Téléphone Android</strong><span>Flutter · Dart</span></div>
+                <span class="flux__fleche"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                <div class="flux__boite"><strong>API Laravel</strong><span>REST · HTTPS</span></div>
+                <span class="flux__fleche"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                <div class="flux__boite"><strong>PostgreSQL</strong><span>Base partagée</span></div>
+              </div>
+              <ul class="arbo">
+                <li><code>lib/composants/</code> interface partagée (boutons, cartes, champs)</li>
+                <li><code>lib/modules/</code> 16 modules métier nommés en français</li>
+                <li><code>lib/noyau/</code> réseau, routeur, sécurité</li>
+              </ul>
+              <p class="note">Couches séparées : Widgets pour l'affichage, Riverpod pour l'état, Dio pour le réseau.</p>
+            </div>
+            <div>
+              <h4 class="sous-titre">Défis techniques résolus</h4>
+              <div class="defi">
+                <h5>Renouvellement du jeton sans boucle infinie</h5>
+                <p>Quand plusieurs requêtes expirent en même temps, un seul renouvellement est lancé (<code>Completer&lt;bool&gt;</code>) et les autres l'attendent.</p>
+              </div>
+              <div class="defi">
+                <h5>Filtre « Non lu » fiable</h5>
+                <p>Un numéro de série ignore les réponses arrivées en retard, pour ne jamais afficher une liste périmée.</p>
+              </div>
+              <div class="defi">
+                <h5>Animation économe en batterie</h5>
+                <p>Le GIF de la mascotte Linky est lu image par image et s'arrête en mode économie d'énergie.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resultats">
+            <div><strong>115/115</strong><span>tests réussis</span></div>
+            <div><strong>16</strong><span>modules métier</span></div>
+            <div><strong>6</strong><span>sprints Scrum</span></div>
+            <div><strong>27</strong><span>tâches livrées</span></div>
+          </div>
+
+          <ul class="badges">
+            <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Dio</li><li>go_router</li><li>Intégration d'API (Laravel)</li>
+            <li>PostgreSQL</li><li>LiveKit</li><li>Firebase (FCM)</li><li>Git / GitHub</li><li>Scrum</li>
+          </ul>
+        </article>
+
+        <!-- ===================== PROJET 2 : PLATEFORME SCOLARITÉ INPTIC ===================== -->
+        <article class="projet panneau" id="projet-inptic" role="tabpanel" aria-labelledby="onglet-inptic" tabindex="0">
+          <div class="projet__entete">
+            <div>
+              <p class="projet__contexte">Projet · INPTIC · 2026 · Application web · En cours</p>
+              <h3>Plateforme de scolarité INPTIC</h3>
+            </div>
+            <a href="https://github.com/ramatoure0096-ai/gestion_etudiant" class="bouton bouton--contour bouton--petit" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Voir le code</a>
+          </div>
+          <p class="projet__description">
+            Plateforme web sécurisée pour gérer sans papier la scolarité de l'INPTIC : étudiants, enseignants,
+            emplois du temps, évaluations et bulletins. Le premier module livré est le suivi des absences, qui remplace les registres papier.
+          </p>
+
+          <div class="trio">
+            <div class="trio__bloc">
+              <h4>Le problème</h4>
+              <p>Des absences notées sur papier, difficiles à compter et à contrôler, et des étudiants en difficulté repérés trop tard.</p>
+            </div>
+            <div class="trio__bloc">
+              <h4>La solution</h4>
+              <p>Une saisie rapide, des totaux calculés automatiquement et une alerte dès 15 heures d'absences non justifiées.</p>
+            </div>
+            <div class="trio__bloc">
+              <h4>Mon rôle</h4>
+              <p>Conception de la base de données, développement complet en PHP et interface responsive.</p>
+            </div>
+          </div>
+
+          <div class="navigateur">
+            <div class="navigateur__barre"><span></span><span></span><span></span></div>
+            <img src="img/inptic-accueil.jpg" alt="Page d'accueil de la plateforme de scolarité INPTIC" loading="lazy">
+          </div>
+
+          <div class="ecrans-web">
+            <figure>
+              <div class="navigateur"><div class="navigateur__barre"><span></span><span></span><span></span></div>
+                <img src="img/inptic-connexion.jpg" alt="Page de connexion de l'espace administration" loading="lazy"></div>
+              <figcaption>Connexion de l'administration</figcaption>
+            </figure>
+            <figure>
+              <div class="navigateur"><div class="navigateur__barre"><span></span><span></span><span></span></div>
+                <img src="img/inptic-modules.jpg" alt="Présentation des six modules de la plateforme" loading="lazy"></div>
+              <figcaption>Présentation des modules</figcaption>
+            </figure>
+            <figure>
+              <div class="navigateur"><div class="navigateur__barre"><span></span><span></span><span></span></div>
+                <img src="img/inptic-formations.jpg" alt="Liste des formations de l'INPTIC" loading="lazy"></div>
+              <figcaption>Formations par pôle</figcaption>
+            </figure>
+          </div>
+
+          <h4 class="sous-titre">Les 6 modules</h4>
+          <ul class="modules modules--2col">
+            <li><span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg> Absences</span><em class="statut statut--ok">Disponible</em></li>
+            <li><span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><line x1="20" y1="8" x2="20" y2="14"></line><line x1="23" y1="11" x2="17" y2="11"></line></svg> Inscriptions</span><em class="statut statut--partiel">En partie</em></li>
+            <li><span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg> Classes et emplois du temps</span><em class="statut">Prévu</em></li>
+            <li><span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg> Enseignants</span><em class="statut">Prévu</em></li>
+            <li><span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg> Notes</span><em class="statut">Prévu</em></li>
+            <li><span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg> Bulletins</span><em class="statut">Prévu</em></li>
+          </ul>
+
+          <h4 class="sous-titre">Module Absences</h4>
+          <div class="grille-fonctions grille-fonctions--3">
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg></span><h5>Tableau de bord</h5><p>Absences justifiées et non justifiées, graphiques par filière et par classe.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span><h5>Alertes automatiques</h5><p>Liste des étudiants qui atteignent 15 heures d'absences non justifiées.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg></span><h5>Saisie rapide</h5><p>Recherche de l'étudiant par son nom et registre filtrable par filière, classe et statut.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><h5>Dossier étudiant</h5><p>Inscription, modification et historique complet des absences de chaque étudiant.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span><h5>Rôles et droits</h5><p>Le surveillant général voit tout ; chaque responsable ne voit que sa filière.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg></span><h5>Impression</h5><p>Fiches d'assiduité et registres imprimables avec l'en-tête officiel INPTIC.</p></div>
+          </div>
+
+          <div class="resultats">
+            <div><strong>6</strong><span>modules prévus</span></div>
+            <div><strong>5</strong><span>profils d'utilisateurs</span></div>
+            <div><strong>15 h</strong><span>seuil d'alerte</span></div>
+            <div><strong>100 %</strong><span>responsive</span></div>
+          </div>
+
+          <ul class="badges">
+            <li>PHP 8 (PDO)</li><li>MySQL</li><li>HTML / CSS</li><li>JavaScript</li><li>Chart.js</li><li>Select2</li><li>Git / GitHub</li>
+          </ul>
+        </article>
+
+        <!-- ===================== PROJET 3 : GABON SIGNALEMENT ===================== -->
+        <article class="projet panneau" id="projet-signalement" role="tabpanel" aria-labelledby="onglet-signalement" tabindex="0">
+          <div class="projet__entete">
+            <div>
+              <p class="projet__contexte">Projet personnel · 2026 · Application web full-stack</p>
+              <h3>Gabon Signalement</h3>
+            </div>
+            <a href="https://github.com/ramatoure0096-ai/gabon-signalement" class="bouton bouton--contour bouton--petit" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Voir le code</a>
+          </div>
+          <p class="projet__description">
+            Plateforme citoyenne pour signaler les problèmes du quotidien au Gabon : nids de poule, coupures d'eau
+            ou d'électricité, effondrements. Chaque habitant place le problème sur une carte, ajoute une photo,
+            et l'administration retrouve tous les signalements au même endroit.
+          </p>
+
+          <div class="navigateur" style="margin-bottom:2.4rem">
+            <div class="navigateur__barre"><span></span><span></span><span></span></div>
+            <img src="img/signalement-accueil.jpg" alt="Page d'accueil de Signalement Gabon avec les catégories routes, électricité et eau" loading="lazy">
+          </div>
+
+          <div class="trio">
+            <div class="trio__bloc">
+              <h4>Le problème</h4>
+              <p>Les incidents sur les routes et les réseaux sont signalés de bouche à oreille, sans lieu précis ni preuve, et rarement suivis.</p>
+            </div>
+            <div class="trio__bloc">
+              <h4>La solution</h4>
+              <p>Un formulaire simple relié à une carte interactive : on touche l'endroit exact, on choisit le type de problème et on joint une photo.</p>
+            </div>
+            <div class="trio__bloc">
+              <h4>Mon rôle</h4>
+              <p>Conception et développement complets : interface React, serveur Node.js / Express et base de données MySQL.</p>
+            </div>
+          </div>
+
+          <div class="deux-colonnes deux-colonnes--centre">
+            <div class="navigateur">
+              <div class="navigateur__barre"><span></span><span></span><span></span></div>
+              <img src="img/signalement-formulaire.jpg" alt="Formulaire de signalement avec choix du problème et carte de Libreville" loading="lazy">
+            </div>
+            <div>
+              <h4 class="sous-titre">Comment ça marche</h4>
+              <ol class="parcours-sig">
+                <li><strong>Choisir le lieu</strong><span>Un clic sur la carte Leaflet, centrée sur Libreville, enregistre la latitude et la longitude.</span></li>
+                <li><strong>Décrire le problème</strong><span>Type de signalement, description et photo jointe.</span></li>
+                <li><strong>Envoyer</strong><span>Le serveur Express enregistre le signalement et l'image dans MySQL.</span></li>
+                <li><strong>Traiter</strong><span>L'administrateur se connecte et consulte tous les signalements, du plus récent au plus ancien.</span></li>
+              </ol>
+            </div>
+          </div>
+
+          <h4 class="sous-titre">Fonctionnalités</h4>
+          <div class="grille-fonctions">
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><h5>Signalement géolocalisé</h5><p>Position exacte choisie directement sur une carte interactive.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg></span><h5>Photo jointe</h5><p>Envoi d'une image comme preuve, stockée sur le serveur (Multer).</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span><h5>4 catégories</h5><p>Nid de poule, coupure d'eau, coupure d'électricité, effondrement.</p></div>
+            <div class="fonction"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg></span><h5>Espace administrateur</h5><p>Connexion dédiée et tableau de bord de tous les signalements.</p></div>
+          </div>
+
+          <div class="deux-colonnes">
+            <div>
+              <h4 class="sous-titre">Architecture</h4>
+              <div class="flux">
+                <div class="flux__boite flux__boite--accent"><strong>Client React</strong><span>React Router · Leaflet</span></div>
+                <span class="flux__fleche"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                <div class="flux__boite"><strong>Serveur Express</strong><span>Node.js</span></div>
+                <span class="flux__fleche"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                <div class="flux__boite"><strong>MySQL</strong><span>mysql2</span></div>
+              </div>
+            </div>
+            <div>
+              <h4 class="sous-titre">Routes du serveur</h4>
+              <ul class="arbo">
+                <li><code>POST /signalements</code> nouveau signalement avec photo</li>
+                <li><code>GET /tous-signalements</code> liste complète, la plus récente d'abord</li>
+                <li><code>POST /admin/login</code> connexion de l'administrateur</li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="badges" style="margin-top:2rem">
+            <li>React 19</li><li>React Router</li><li>Leaflet</li><li>Node.js</li><li>Express 5</li><li>Multer</li><li>MySQL</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section id="competences" class="section">
+      <div class="conteneur">
+        <p class="etiquette">Compétences</p>
+        <h2>Mes outils au quotidien</h2>
+        <div class="cartes">
+          <div class="carte"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span><h3>Mobile</h3>
+            <ul class="badges"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Android / Gradle</li><li>Firebase</li></ul></div>
+          <div class="carte"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg></span><h3>Back-end</h3>
+            <ul class="badges"><li>PHP 8</li><li>Laravel (bases)</li><li>Node.js</li><li>Express</li><li>Intégration d'API</li><li>Authentification 2FA</li></ul></div>
+          <div class="carte"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></span><h3>Front-end</h3>
+            <ul class="badges"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Next.js (bases)</li><li>Leaflet</li><li>Responsive</li></ul></div>
+          <div class="carte"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg></span><h3>Données et conception</h3>
+            <ul class="badges"><li>MySQL</li><li>PostgreSQL</li><li>Merise (MCD, MLD)</li><li>UML</li></ul></div>
+          <div class="carte"><span class="ico"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="6" y1="3" x2="6" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg></span><h3>Outils et méthode</h3>
+            <ul class="badges"><li>Git et GitHub</li><li>VS Code</li><li>Tests automatisés</li><li>Scrum</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MÉTHODE ========== -->
+    <section class="section section--fond">
+      <div class="conteneur">
+        <p class="etiquette">Méthode</p>
+        <h2>Comment je travaille</h2>
+        <ol class="etapes">
+          <li><span class="etapes__num">01</span><h3>Comprendre</h3><p>J'écoute les utilisateurs et je liste leurs vrais besoins.</p></li>
+          <li><span class="etapes__num">02</span><h3>Modéliser</h3><p>Cas d'utilisation, diagrammes de séquence, MCD et MLD.</p></li>
+          <li><span class="etapes__num">03</span><h3>Développer</h3><p>Code modulaire, en sprints courts, versionné avec Git.</p></li>
+          <li><span class="etapes__num">04</span><h3>Tester et livrer</h3><p>Tests automatisés, essais sur appareil réel, puis livraison.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PARCOURS ========== -->
+    <section id="parcours" class="section">
+      <div class="conteneur">
+        <p class="etiquette">Parcours</p>
+        <h2>Formation et expérience</h2>
+        <ol class="frise">
+          <li class="frise__etape">
+            <span class="frise__date">2026</span>
+            <h3>Stage — Développeuse mobile</h3>
+            <p class="frise__lieu">CNX 4.0 · Libreville</p>
+            <p>Conception et réalisation de l'application CNX LINK Mobile, de la modélisation (UML, Merise) jusqu'à la livraison de l'APK signé, testée sur appareil réel.</p>
+          </li>
+          <li class="frise__etape">
+            <span class="frise__date">DTS</span>
+            <h3>Diplôme de Technicien Supérieur — Génie Informatique</h3>
+            <p class="frise__lieu">INPTIC · Libreville</p>
+            <p>Programmation, bases de données, réseaux et conception de systèmes d'information.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact">
+      <div class="conteneur contact__boite">
+        <h2>Travaillons ensemble</h2>
+        <p>Une offre d'emploi, un stage ou un projet ? Écrivez-moi, je réponds rapidement.</p>
+        <div class="contact__liens">
+          <a href="mailto:ramatoure0096@gmail.com" class="bouton bouton--blanc"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg> ramatoure0096@gmail.com</a>
+          <a href="https://www.linkedin.com/in/ramata-toure-49a9a3333" class="bouton bouton--contour-blanc" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg> LinkedIn</a>
+          <a href="https://github.com/ramata-ui" class="bouton bouton--contour-blanc" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> github.com/ramata-ui</a>
+          <a href="https://github.com/ramatoure0096-ai" class="bouton bouton--contour-blanc" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> github.com/ramatoure0096-ai</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">© <span id="annee">2026</span> Ramata TOURE · Fait en HTML, CSS et JavaScript</div>
+  </footer>
+
+  <button class="retour-haut" aria-label="Revenir en haut de la page"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg></button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
